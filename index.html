@@ -18,7 +18,7 @@
 <body>
   <main>
     <h1>allplay 개인정보처리방침</h1>
-    <p class="meta">앱 이름: <strong>allplay</strong> (패키지 ID: <code>com.mills.allplay</code>) · 개발사: <strong>주식회사 밀</strong> · 시행일: 2026-12-26</p>
+    <p class="meta">앱 이름: <strong>allplay</strong> (패키지 ID: <code>com.mills.allplay</code>) · 개발사: <strong>주식회사 밀</strong> · 시행일: 2026-12-28</p>
     <p><strong>allplay</strong>(이하 "본 앱")는 기기에 있는 영상과 음악, 사용자가 연 인터넷 미디어를 재생하는 유료 앱입니다. 회원가입, 로그인, 개발자 서버, 광고 SDK, 사용자 행동 분석 도구를 사용하지 않습니다.</p>
 
     <h2>1. 개발자가 수집하는 개인정보</h2>
@@ -31,7 +31,8 @@
     <ul>
       <li>이어보기를 위해 이어보기 대상인 파일이나 인터넷 주소, 제목, 종류, 길이, 크기, 재생 위치, 재생한 시각, 폴더 위치, 같은 파일인지 확인하는 식별값을 기기에 저장합니다.</li>
       <li>사용자가 등록한 폴더와 파일의 읽기 권한 정보, 앱 설정을 기기에 저장합니다. 일부 자막은 재생하는 동안 앱의 임시 폴더에 복사합니다.</li>
-      <li>Android의 자동 백업이나 새 기기로 옮기기를 사용하면 <strong>앱 설정만</strong> 사용자의 Google 계정이나 새 기기로 복사될 수 있습니다. 재생 기록, 등록한 폴더, 임시 파일은 제외합니다.</li>
+      <li>Android 11 이상에서 파일을 휴지통으로 옮기면 되돌릴 수 있도록 그 파일과 남겨 둔 사본의 이름, 폴더 위치, 종류, 크기, 수정 시각, 저장소와 파일을 구별하는 값, 옮기기를 요청한 시각, 기기를 켠 횟수를 기기에 저장합니다. 되돌렸거나 휴지통에서 없어진 파일의 기록은 앱의 휴지통 화면을 열 때 정리합니다. 확인할 수 없는 파일의 기록은 남을 수 있습니다.</li>
+      <li>Android의 자동 백업이나 새 기기로 옮기기를 사용하면 <strong>앱 설정만</strong> 사용자의 Google 계정이나 새 기기로 복사될 수 있습니다. 재생 기록, 등록한 폴더, 휴지통 기록, 임시 파일은 제외합니다.</li>
       <li>이어보기 기록은 앱에서 지울 수 있습니다. 앱을 삭제하면 기기 안의 앱 전용 데이터가 지워집니다. Google 계정에 백업된 설정은 Google 계정에서 관리합니다.</li>
       <li>재생 중인 제목, 아티스트, 앨범 그림은 알림, 잠금 화면, 연결한 미디어 기기에 표시될 수 있습니다.</li>
     </ul>
@@ -45,7 +46,8 @@
 
     <h2>4. 앱 권한 사용 목적</h2>
     <ul>
-      <li>영상과 음악 읽기(<code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>, Android 12L 이하 <code>READ_EXTERNAL_STORAGE</code>): 기기의 영상과 음악 목록과 미리보기를 보여 주고 재생합니다.</li>
+      <li>영상과 음악 읽기(<code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>, Android 12L 이하 <code>READ_EXTERNAL_STORAGE</code>): 기기의 영상과 음악 목록과 미리보기를 보여 주고 재생합니다. 사용자가 중복 찾기를 시작하면 파일 내용을 기기 안에서만 비교하며, 내용이나 비교 결과를 밖으로 보내지 않습니다.</li>
+      <li>휴지통으로 옮기기와 되돌리기: 따로 권한을 받지 않습니다. 사용자가 고른 파일만 대상으로 하며, 매번 Android의 확인 창에서 사용자가 허용해야 실행됩니다. 본 앱은 사용자의 영상·음악 파일을 완전히 삭제하지 않습니다. 휴지통에 있는 파일은 Android가 정한 기간이 지나면 삭제될 수 있습니다.</li>
       <li>인터넷(<code>INTERNET</code>): 위 3번의 재생에 사용합니다.</li>
       <li>미디어 재생 서비스(<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code>): 화면을 끄거나 다른 앱을 쓰는 동안 재생을 이어 가고 알림에서 조작할 수 있게 합니다.</li>
     </ul>
@@ -65,11 +67,11 @@
     <p><strong>allplay</strong> (<code>com.mills.allplay</code>), developed by <strong>Mills Inc.</strong>, is a paid app that plays video and music on your device and internet media you open. It has no accounts, no developer servers, no advertising SDKs and no analytics.</p>
     <ul>
       <li><strong>Data collected by the developer: none.</strong> The app does not send your personal data or playback history to us, and does not provide it to other companies for advertising or analytics.</li>
-      <li><strong>Stored on your device:</strong> to resume playback, the app stores, for eligible played files or internet media, the address, title, type, length, size, playback position, time played, folder location and a value used to recognise the same file. It also stores added folders, read permissions for files and app settings. Some subtitles are copied to the app's temporary folder during playback.</li>
-      <li><strong>Backup:</strong> if you use Android backup or device transfer, only app settings may be copied to your Google account or new device. Playback history, added folders and temporary files are excluded.</li>
+      <li><strong>Stored on your device:</strong> to resume playback, the app stores, for eligible played files or internet media, the address, title, type, length, size, playback position, time played, folder location and a value used to recognise the same file. It also stores added folders, read permissions for files and app settings. When you move files to the trash (Android 11 or later), it stores the name, folder, type, size, modified time, storage and file identifiers, the time you requested the move and the device's boot count for those files and the copies you kept, so that you can restore them. Records of files that were restored or are no longer in the trash are cleaned up when you open the app's trash screen. Records of files that cannot be checked may remain. Some subtitles are copied to the app's temporary folder during playback.</li>
+      <li><strong>Backup:</strong> if you use Android backup or device transfer, only app settings may be copied to your Google account or new device. Playback history, added folders, trash records and temporary files are excluded.</li>
       <li><strong>Deletion:</strong> you can clear resume history in the app. Uninstalling removes the app's private data from the device. Settings backed up to your Google account are managed in that account.</li>
       <li><strong>Internet access:</strong> the app connects to internet addresses that you open or that another app passes to it for playback, to addresses listed inside playlists and streams, and to addresses they redirect to. Those servers can see connection details such as your IP address and the address requested, and handle them under their own policies. If you choose a cloud file, the app that provides it may use the internet. External links open in your browser.</li>
-      <li><strong>Permissions:</strong> media permissions are used to list, preview and play your videos and music. The media playback service keeps playback going in the background with notification controls. Title, artist and artwork may appear in notifications, on the lock screen and on connected media devices.</li>
+      <li><strong>Permissions:</strong> media permissions are used to list, preview and play your videos and music. If you start the duplicate finder, file contents are compared on your device only, and neither the contents nor the results are sent anywhere. Moving files to the trash and restoring them needs no extra permission: it applies only to files you choose, and you confirm each request in an Android dialog. The app does not permanently delete your media files; Android may delete files left in the trash after a period it sets. The media playback service keeps playback going in the background with notification controls. Title, artist and artwork may appear in notifications, on the lock screen and on connected media devices.</li>
       <li><strong>Children:</strong> the app is intended for adults aged 18 and over. We do not collect personal data from any user, including children, through the app.</li>
     </ul>
     <p>Contact: <a href="mailto:mill@mills.co.kr">mill@mills.co.kr</a></p>
